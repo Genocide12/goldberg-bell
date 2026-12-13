@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Goldberg Bell — project cover" width="100%"></p>
+
+# Goldberg Bell
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/goldberg-bell/) · [Releases](https://github.com/Genocide12/goldberg-bell/releases) · [Issues](https://github.com/Genocide12/goldberg-bell/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Интерактивная машина Голдберга и физические эксперименты с несколькими версиями сцен. Ссылки на отдельные эпохи и технические материалы — ниже.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Interactive Rube Goldberg machine and physics experiments across multiple scene versions. See the original links and technical material below.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
