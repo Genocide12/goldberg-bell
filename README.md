@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Интерактивная машина Голдберга и физические эксперименты с несколькими версиями сцен. Ссылки на отдельные эпохи и технические материалы — ниже.
+
+**EN.** Interactive Rube Goldberg machine and physics experiments across multiple scene versions. See the original links and technical material below.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/goldberg-bell) · [Открыть / Open](https://genocide12.github.io/goldberg-bell/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 <div align="center">
 
 <img src="assets/banner.png" alt="Машина Голдберга · Город из карт" width="880">
